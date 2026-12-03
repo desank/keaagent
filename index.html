@@ -6,30 +6,39 @@
 <title>Kea Agent | Trip planners for families and small groups</title>
 <meta name="description" content="Kea Agent builds practical trip-planning workbooks for families and small groups: planners built from real multi-city trips, not blank templates. Free downloads.">
 <style>
-  :root { --ink:#1d2733; --muted:#5c6b7a; --accent:#0a7d55; --bg:#ffffff; }
+  :root { --ink:#1d2733; --muted:#5c6b7a; --accent:#0a7d55; --bg:#ffffff; --soft:#f4f7f5; }
   * { box-sizing:border-box; }
   body { margin:0; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif; color:var(--ink); background:var(--bg); line-height:1.6; }
-  main { max-width:640px; margin:0 auto; padding:64px 24px; }
+  nav { max-width:640px; margin:0 auto; padding:24px 24px 0; display:flex; gap:24px; align-items:baseline; }
+  nav .brand { font-weight:700; color:var(--ink); text-decoration:none; }
+  nav .other { color:var(--muted); text-decoration:none; font-size:.95rem; }
+  nav .other:hover { color:var(--accent); }
+  main { max-width:640px; margin:0 auto; padding:40px 24px 64px; }
   h1 { font-size:2rem; line-height:1.2; margin:0 0 12px; }
   p.lede { font-size:1.1rem; color:var(--muted); margin:0 0 40px; }
   ul { padding-left:20px; }
   li { margin-bottom:12px; }
   a { color:var(--accent); }
+  .card { background:var(--soft); border-radius:14px; padding:28px 24px; }
   .signup { margin-top:56px; }
   footer { border-top:1px solid #e6eaee; margin-top:56px; padding-top:20px; font-size:.9rem; color:var(--muted); }
 </style>
 </head>
 <body>
+<nav>
+  <a class="brand" href="/">Kea Agent</a>
+  <a class="other" href="/vietnam-workbook/">Vietnam planner</a>
+</nav>
 <main>
   <h1>Kea Agent</h1>
   <p class="lede">Kea Agent builds practical trip-planning workbooks for families and small groups. Built from real multi-city trips, not blank templates.</p>
   <ul>
     <li><a href="/vietnam-workbook/">Vietnam family trip planner</a> &mdash; a free workbook that keeps an 11-day, 3-city, 5-person family trip organised: bookings, day plans and budget in one file.</li>
   </ul>
-  <section class="signup">
+  <section class="signup card">
     <script async data-uid="7e54951b83" src="https://kea-agent.kit.com/7e54951b83/index.js"></script>
   </section>
-  <footer>&copy; Kea Agent. Practical trip planning, free workbooks.</footer>
+  <footer>&copy; Kea Agent. Practical trip planners for families and small groups.</footer>
 </main>
 </body>
 </html>
